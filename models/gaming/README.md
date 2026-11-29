@@ -1,6 +1,6 @@
 # Gaming-Wandbilder
 
-Sammlung sechseckiger Wandbilder für abgeschlossene Spiele. `ahsoka/` enthält die unveränderten Vorlagendateien; `patrizier2/` enthält das neue Motiv und sein Modell.
+Sammlung sechseckiger Wandbilder für abgeschlossene Spiele. `ahsoka/` enthält die unveränderten Vorlagendateien; `patrizier2/` enthält das Patrizier-Motiv und sein Modell. Weitere Spiele: [Cyberpunk 2077](cyberpunk-2077/README.md) und [DSA – Das Schwarze Auge / Nordlandtrilogie](dsa/README.md).
 
 ## Patrizier II
 
